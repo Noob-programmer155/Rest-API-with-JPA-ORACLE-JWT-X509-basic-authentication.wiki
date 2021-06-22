@@ -13,7 +13,7 @@ this Rest API implement some technology that usefull nowadays, it`s **JPA** and 
 > load project and run it to compiler with spring boot App
 
 ## Usage
-this Rest API is used for demo only. 
+this Rest API is used for demo only, use initial login **username** : **_Amar_** and **password** : **_Amar_** to access this security. 
 
 ## Credits
 **Author**: Amar \
